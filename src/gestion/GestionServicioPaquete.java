@@ -4,10 +4,7 @@ import clases.PaquetePromocional;
 import clases.Prenda;
 import clases.ServicioAcabado;
 
-/**
- * Integrante 3 - RF04
- * Gestiona servicios de acabado y paquetes promocionales en arreglos de objetos.
- */
+
 public class GestionServicioPaquete {
 
     private ServicioAcabado[] servicios;

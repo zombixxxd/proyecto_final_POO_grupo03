@@ -9,10 +9,7 @@ import clases.Prenda;
 import clases.Tela;
 import utilitario.Fecha;
 
-/**
- * Integrante 2 (validacion y registro RF05) e Integrante 3 (flujo operativo RF06)
- * Gestiona el arreglo de pedidos de produccion.
- */
+
 public class GestionPedido implements IConstantes {
 
     private Pedido[] pedidos;
