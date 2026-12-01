@@ -1,9 +1,5 @@
 package utilitario;
 
-/**
- * Clase Fecha implementada segun las sesiones de clase (Semana 06 y 08).
- * Permite validar fechas, comparar rangos y calcular dias entre dos fechas.
- */
 public class Fecha {
 
     // Atributos

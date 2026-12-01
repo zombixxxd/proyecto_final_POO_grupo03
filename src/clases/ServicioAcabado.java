@@ -1,9 +1,6 @@
 package clases;
 
-/**
- * Integrante 3 - RF04
- * Servicio adicional de acabado (estampado, bordado de logo, empaque personalizado).
- */
+
 public class ServicioAcabado {
 
     private String codigo;

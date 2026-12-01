@@ -1,9 +1,5 @@
 package clases;
 
-/**
- * Integrante 2 y 3 - RF05 y RF06
- * Linea de detalle de un pedido por modelo, color, talla y cantidad.
- */
 public class DetallePedido implements IConstantes {
 
     private Prenda prenda;

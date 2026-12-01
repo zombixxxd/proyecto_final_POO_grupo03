@@ -1,9 +1,5 @@
 package clases;
 
-/**
- * Integrante 3 - RF04
- * Paquete promocional compuesto por prendas y servicios existentes con precio cerrado.
- */
 public class PaquetePromocional {
 
     private String codigo;
