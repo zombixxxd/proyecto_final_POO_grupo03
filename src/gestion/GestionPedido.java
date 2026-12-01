@@ -9,7 +9,10 @@ import clases.Prenda;
 import clases.Tela;
 import utilitario.Fecha;
 
-
+/**
+ * Integrante 2 (validacion y registro RF05) e Integrante 3 (flujo operativo RF06)
+ * Gestiona el arreglo de pedidos de produccion.
+ */
 public class GestionPedido implements IConstantes {
 
     private Pedido[] pedidos;
@@ -59,7 +62,7 @@ public class GestionPedido implements IConstantes {
         return null;
     }
 
-    //RF05: Validaciones completas antes de registrar
+    // Integrante 2 - RF05: Validaciones completas antes de registrar
     public String validarYRegistrarPedido(Pedido pedido) {
         if (totalPedidos == pedidos.length) {
             return "No se pueden registrar mas pedidos (arreglo lleno).";
@@ -176,7 +179,7 @@ public class GestionPedido implements IConstantes {
         return suma;
     }
 
-    
+    // Integrante 3 - RF06: Flujo operativo del pedido
     public String confirmarPedido(String numero) {
         Pedido p = buscarPorNumero(numero);
         if (p == null) return "Pedido no encontrado.";

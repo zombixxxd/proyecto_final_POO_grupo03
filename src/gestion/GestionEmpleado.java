@@ -1,4 +1,3 @@
-ya i
 package gestion;
 
 import clases.Empleado;

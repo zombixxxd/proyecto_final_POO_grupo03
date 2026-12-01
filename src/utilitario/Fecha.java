@@ -1,6 +1,9 @@
 package utilitario;
 
-
+/**
+ * Clase Fecha implementada segun las sesiones de clase (Semana 06 y 08).
+ * Permite validar fechas, comparar rangos y calcular dias entre dos fechas.
+ */
 public class Fecha {
 
     // Atributos
@@ -46,7 +49,7 @@ public class Fecha {
         this.anio = anio;
     }
 
-    // Se convierte texto dd/MM/yyyy en un objeto Fecha
+    // Convierte texto dd/MM/yyyy en un objeto Fecha
     public static Fecha parsear(String texto) {
         if (texto == null) {
             return null;
@@ -87,7 +90,7 @@ public class Fecha {
         return 31;
     }
 
-    // Se convierte la fecha a un numero entero aproximado de dias para comparar facilmente
+    // Convierte la fecha a un numero entero aproximado de dias para comparar facilmente
     public int aDiasTotales() {
         int total = anio * 365 + (anio / 4);
         for (int m = 1; m < mes; m++) {
