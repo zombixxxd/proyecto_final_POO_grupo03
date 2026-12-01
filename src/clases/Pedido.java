@@ -2,6 +2,10 @@ package clases;
 
 import utilitario.Fecha;
 
+/**
+ * Integrante 2 (registro y calculo) e Integrante 3 (flujo de estados e historial)
+ * RF05, RF06, RF07, RF08 y RF10
+ */
 public class Pedido implements IConstantes {
 
     private static int contadorPedidos = 0;
