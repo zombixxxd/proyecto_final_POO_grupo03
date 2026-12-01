@@ -65,6 +65,7 @@ public frmReportes(GestionInventario gestionInventario, GestionPedido gestionPed
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle(".: Reportes Gerenciales (RF08) :.");
+        setPreferredSize(new java.awt.Dimension(920, 520));
         getContentPane().setLayout(new java.awt.BorderLayout(10, 10));
 
         pnlFechas.setLayout(new java.awt.FlowLayout(java.awt.FlowLayout.LEFT, 10, 8));

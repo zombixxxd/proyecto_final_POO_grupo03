@@ -1,4 +1,3 @@
-
 package clases;
 
 
@@ -10,4 +9,3 @@ public interface IConstantes {
     int MINIMO_DIAS_ENTREGA = 7;
     int CAPACIDAD_DIARIA_PLANTA = 120;
 }
-
